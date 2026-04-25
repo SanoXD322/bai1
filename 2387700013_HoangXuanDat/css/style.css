@@ -1,0 +1,183 @@
+/* --- PHẦN 1: KHUNG CHÍNH (CONTAINER) --- */
+#container {
+    width: 960px; /* Giả sử giao diện có chiều rộng 960px [cite: 326] */
+    margin: auto; /* Giúp toàn bộ trang web nằm giữa màn hình [cite: 326, 331] */
+}
+
+/* --- PHẦN 2: HEADER & NAVIGATION --- */
+#header {
+    /* Phần đầu trang */
+}
+
+.logo {
+    width: 140px; /* [cite: 341] */
+    margin: 0 10px; /* [cite: 342] */
+    float: left; /* [cite: 343] */
+}
+
+.nav {
+    width: 780px; /* [cite: 344] */
+    margin: 0 10px; /* [cite: 345] */
+    float: left; /* [cite: 346] */
+    padding-top: 50px; /* [cite: 347] */
+}
+
+.nav ul {
+    margin: 0; /* [cite: 351] */
+    padding: 0; /* [cite: 352] */
+    list-style: none; /* [cite: 353] */
+    float: right; /* [cite: 355] */
+}
+
+.nav ul li {
+    float: left; /* [cite: 358] */
+}
+
+.nav ul li a {
+    padding: 0 20px 5px 20px; /* [cite: 361] */
+    text-decoration: none; /* [cite: 362] */
+    font-family: Tahoma, Geneva, sans-serif; /* [cite: 363] */
+    font-size: 20px; /* [cite: 364] */
+    color: #889297; /* [cite: 365] */
+}
+
+.nav ul li a:hover {
+    color: #d23434; /* [cite: 368] */
+    border-bottom: 3px solid #626b70; /* [cite: 369] */
+}
+
+.nav ul li a:active {
+    color: #03F; /* [cite: 371] */
+    border-bottom: 3px solid #09F; /* [cite: 372] */
+}
+
+/* --- PHẦN 3: SLIDER --- */
+#slider {
+    width: 940px; /* [cite: 379] */
+    margin: 10px 10px; /* [cite: 380] */
+}
+
+/* --- PHẦN 4: CLASS XÓA ĐỊNH DẠNG FLOAT --- */
+.clear {
+    clear: both; /* Để các thành phần không chiếm chỗ của nhau [cite: 383, 385] */
+}
+
+/* --- PHẦN 5: MENU TRÁI (ASIDE) --- */
+#aside {
+    width: 220px; /* [cite: 390] */
+    margin: 10px; /* [cite: 391] */
+    float: left; /* [cite: 392] */
+}
+
+#aside h2 {
+    color: #596267; /* [cite: 401] */
+    font-family: Arial, Helvetica, sans-serif; /* [cite: 402] */
+    font-size: 26px; /* [cite: 403] */
+    border-bottom: 3px solid #dcele3; /* [cite: 404] */
+}
+
+#aside ul {
+    padding: 0; /* [cite: 396] */
+    margin: 0; /* [cite: 397] */
+    list-style: none; /* [cite: 398] */
+}
+
+#aside ul li a {
+    color: #596267; /* [cite: 406] */
+    text-decoration: none; /* [cite: 407] */
+    font-family: Arial, Helvetica, sans-serif; /* [cite: 408] */
+    font-size: 16px; /* [cite: 409] */
+    border-bottom: 1px solid #dcele3; /* [cite: 410] */
+    display: block; /* [cite: 411] */
+    line-height: 40px; /* [cite: 412] */
+}
+
+/* --- PHẦN 6: NỘI DUNG CHÍNH (CONTENT) --- */
+#content {
+    width: 720px; /* [cite: 427] */
+    float: left; /* [cite: 428] */
+}
+
+/* Mẫu thiết kế mới [cite: 431] */
+.mau thiet ke moi {
+    width: 720px; /* [cite: 433] */
+    padding-top: 62px; /* [cite: 434] */
+}
+
+.san pham {
+    width: 220px; /* [cite: 438] */
+    float: left; /* [cite: 439] */
+    margin: 0 10px; /* [cite: 440] */
+}
+
+.san pham h3 {
+    color: #303131; /* [cite: 444] */
+    font-size: 15px; /* [cite: 448] */
+    font-family: Tahoma, Geneva, sans-serif; /* [cite: 449] */
+}
+
+.san_pham p {
+    color: #787a7b; /* [cite: 451] */
+    font-size: 12px; /* [cite: 452] */
+    font-family: Tahoma, Geneva, sans-serif; /* [cite: 453] */
+    line-height: 24px; /* [cite: 453] */
+}
+
+/* Sản phẩm cao cấp [cite: 454] */
+.noi that cao cap {
+    width: 720px; /* [cite: 457] */
+    padding-top: 42px; /* [cite: 458] */
+}
+
+.sp_cao_cap {
+    width: 220px; /* [cite: 460] */
+    float: left; /* [cite: 461] */
+    margin: 10px; /* [cite: 462] */
+}
+
+.sp cao cap h3 {
+    color: #d23434; /* [cite: 464] */
+    font-size: 15px; /* [cite: 465] */
+    font-family: Tahoma, Geneva, sans-serif; /* [cite: 466] */
+}
+
+.sp_cao_cap p {
+    color: #787a7b; /* [cite: 470] */
+    font-size: 12px; /* [cite: 471] */
+    font-family: Tahoma, Geneva, sans-serif; /* [cite: 472] */
+    line-height: 24px; /* [cite: 472] */
+}
+
+.sp_cao_cap a {
+    text-decoration: none; /* [cite: 475] */
+    color: #fff; /* [cite: 476] */
+    background-color: #d23434; /* [cite: 477] */
+    padding: 0 15px; /* [cite: 478] */
+    float: right; /* [cite: 479] */
+    line-height: 30px; /* [cite: 480] */
+}
+
+/* --- PHẦN 7: CHÂN TRANG (FOOTER) --- */
+#footer {
+    width: 940px; /* [cite: 487] */
+    height: 100px; /* [cite: 488] */
+    background-color: #333637; /* [cite: 489] */
+    margin: 10px; /* [cite: 490] */
+    clear: both; /* Đảm bảo footer luôn nằm dưới cùng */
+}
+
+.dia_chi {
+    width: 700px; /* [cite: 497] */
+    color: #fff; /* [cite: 498] */
+    font-size: 16px; /* [cite: 499] */
+    line-height: 24px; /* [cite: 500] */
+    font-family: Tahoma, Geneva, sans-serif; /* [cite: 501] */
+    float: left; /* [cite: 501] */
+}
+
+.icon {
+    width: 60px; /* [cite: 503] */
+    margin: 0 10px; /* [cite: 504] */
+    float: left; /* [cite: 505] */
+    padding-top: 20px; /* [cite: 506] */
+}
